@@ -1,0 +1,3 @@
+# Stock launcher (Zeasn "Whale"). Disable ONLY after the new launcher is installed: com.newlink.nlprovision then
+# falls back to it for Home. Undo: tools\restore.ps1 -TvHost <projector ip> lists\stock-launcher.txt
+com.zeasn.whale.saas

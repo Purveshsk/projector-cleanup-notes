@@ -1,0 +1,9 @@
+# E Gate Atom 4X (EO9022), Android 12: packages disabled with pm disable-user --user 0, nothing uninstalled.
+# Apply: tools\disable.ps1 -TvHost <projector ip> lists\debloat.txt    Undo: tools\restore.ps1 (same list)
+zeasn.open.technical.tv.store       # Zeasn app store; Google Play stays
+com.newlink.screensaver             # Newlink picture / calendar screensaver
+com.android.bips                    # default print service
+com.android.wallpaperbackup
+com.android.sharedstoragebackup
+com.android.bookmarkprovider        # browser bookmarks, no browser installed
+com.android.bluetoothmidiservice    # Bluetooth MIDI instruments

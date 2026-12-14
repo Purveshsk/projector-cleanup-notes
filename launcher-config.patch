@@ -1,0 +1,36 @@
+diff --git a/launcher/app/src/main/res/values/config.xml b/launcher/app/src/main/res/values/config.xml
+index f83a615b..f87a689c 100644
+--- a/launcher/app/src/main/res/values/config.xml
++++ b/launcher/app/src/main/res/values/config.xml
+@@ -21,2 +21 @@
+-        <item>com.netflix.ninja</item>
+-        <item>in.startv.hotstar</item>
++        <item>com.netflix.mediaclient</item>
+@@ -24 +23,2 @@
+-        <item>com.apple.atve.androidtv.appletv</item>
++        <item>com.amazon.amazonvideo.livingroom</item>
++        <item>in.startv.hotstar</item>
+@@ -105 +105 @@
+-    <bool name="key_filter">true</bool>
++    <bool name="key_filter">false</bool>
+@@ -185 +185 @@
+-    <string name="stock_home_redirect" translatable="false"></string>
++    <string name="stock_home_redirect" translatable="false">com.zeasn.whale.saas</string>
+@@ -292,0 +293,2 @@
++        <item>com.netflix.mediaclient</item>
++        <item>in.startv.hotstar</item>
+@@ -387,0 +390 @@
++        <item>com.netflix.mediaclient=logo_netflix:0.68</item>
+@@ -399,0 +403 @@
++        <item>com.netflix.mediaclient=#E50914</item>
+@@ -409,7 +412,0 @@
+-        <item>com.google.android.youtube.tv=That\'s what she said.</item>
+-        <item>com.netflix.ninja=Bazinga.</item>
+-        <item>com.google.android.youtube.tvmusic=Music to my ears.|Turn it up.</item>
+-        <item>com.amazon.amazonvideo.livingroom=Run, Barry, run.</item>
+-        <item>in.startv.hotstar=Legen? wait for it? dary.</item>
+-        <item>com.crunchyroll.crunchyroid=Believe it!</item>
+-        <item>com.apple.atve.androidtv.appletv=Be curious, not judgmental.</item>
+@@ -426,2 +422,0 @@
+-        <item>IND</item>
+-        <item>Indian Premier League</item>
